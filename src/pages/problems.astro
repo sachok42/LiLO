@@ -1,0 +1,85 @@
+---
+import Layout from '../layouts/Layout.astro';
+import * as introMd from '../../content/problems-intro.md';
+import type { MarkdownInstance } from 'astro';
+
+interface ProblemFrontmatter {
+  title: string;
+  topic: string;
+  difficulty: string;
+  author: string;
+  source: string;
+  sourceUrl?: string;
+}
+
+const IntroContent = introMd.Content;
+
+// Automatically load every problem and its matching *-solution.md file from content/problems/
+const allProblemFiles = import.meta.glob<MarkdownInstance<ProblemFrontmatter>>(
+  '../../content/problems/*.md',
+  { eager: true }
+);
+
+const problemEntries = Object.entries(allProblemFiles)
+  .filter(([path]) => !path.endsWith('-solution.md'))
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([path, mod]) => {
+    const solutionPath = path.replace(/\.md$/, '-solution.md');
+    const solutionMod = allProblemFiles[solutionPath];
+    return {
+      frontmatter: mod.frontmatter,
+      ProblemContent: mod.Content,
+      SolutionContent: solutionMod?.Content,
+    };
+  });
+---
+
+<Layout title="Sample Problems — Lithuanian Linguistics Olympiad (LiLO)">
+  <section class="section">
+    <div class="container">
+      <div class="prose">
+        <IntroContent />
+      </div>
+
+      <div class="problem-list">
+        {problemEntries.map((item, index) => (
+          <article class="problem-card">
+            <header class="problem-header">
+              <div class="problem-meta">
+                <span>Problem {index + 1}</span>
+                <span>·</span>
+                <span>{item.frontmatter.topic}</span>
+                <span>·</span>
+                <span>{item.frontmatter.difficulty}</span>
+              </div>
+              <h3 class="problem-title">{item.frontmatter.title}</h3>
+              <p class="problem-credit">
+                By {item.frontmatter.author} —{' '}
+                {item.frontmatter.sourceUrl ? (
+                  <a href={item.frontmatter.sourceUrl} target="_blank" rel="noopener noreferrer">
+                    {item.frontmatter.source}
+                  </a>
+                ) : (
+                  item.frontmatter.source
+                )}
+              </p>
+            </header>
+
+            <div class="prose">
+              <item.ProblemContent />
+            </div>
+
+            {item.SolutionContent && (
+              <details class="solution-toggle">
+                <summary>Show official solution</summary>
+                <div class="solution-body prose">
+                  <item.SolutionContent />
+                </div>
+              </details>
+            )}
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

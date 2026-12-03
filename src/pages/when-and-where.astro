@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Layout.astro';
+import * as eventMd from '../../content/event.md';
+
+const EventContent = eventMd.Content;
+---
+
+<Layout title="When & Where — Lithuanian Linguistics Olympiad (LiLO)">
+  <section class="section">
+    <div class="container">
+      <div class="event-box prose">
+        <EventContent />
+      </div>
+    </div>
+  </section>
+</Layout>

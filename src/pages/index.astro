@@ -1,0 +1,43 @@
+---
+import Layout from '../layouts/Layout.astro';
+import * as heroMd from '../../content/hero.md';
+import * as aboutMd from '../../content/about.md';
+import * as overviewMd from '../../content/home-overview.md';
+
+const HeroContent = heroMd.Content;
+const AboutContent = aboutMd.Content;
+const OverviewContent = overviewMd.Content;
+
+const { title, subtitle } = heroMd.frontmatter as {
+  title: string;
+  subtitle: string;
+};
+---
+
+<Layout title={`${title} (LiLO)`}>
+  <section class="hero">
+    <div class="container">
+      <h1>{title}</h1>
+      <p class="hero-subtitle">{subtitle}</p>
+      <div class="hero-body">
+        <HeroContent />
+      </div>
+      <div class="hero-actions">
+        <a href="/problems" class="btn btn-white">Try Sample Problems</a>
+        <a href="/when-and-where" class="btn btn-outline-white">When &amp; Where</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container prose">
+      <AboutContent />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container prose">
+      <OverviewContent />
+    </div>
+  </section>
+</Layout>
