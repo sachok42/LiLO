@@ -230,6 +230,10 @@ main {
   font-weight: 700;
 }
 
+.prose * + h2 {
+  margin-top: 2.75rem;
+}
+
 .prose h3 {
   margin: 2.25rem 0 0.75rem;
   font-size: 1.25rem;
@@ -273,6 +277,19 @@ main {
 .prose strong {
   color: var(--ink);
   font-weight: 600;
+}
+
+.prose blockquote {
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.65rem 1rem;
+  border-left: 3px solid var(--green-border);
+  background-color: var(--green-tint);
+  color: var(--ink);
+  border-radius: 0 4px 4px 0;
+}
+
+.prose blockquote p:last-child {
+  margin-bottom: 0;
 }
 
 .prose code {

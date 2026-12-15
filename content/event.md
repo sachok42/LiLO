@@ -1,22 +1,34 @@
-## When & Where
-
-Details for the upcoming edition of the Lithuanian Linguistics Olympiad will be announced here. Replace the placeholders below once confirmed.
+## Event Info
 
 | Detail | Information |
 | :--- | :--- |
-| **Date** | *[Placeholder — e.g., Saturday, April 18, 2026]* |
-| **Time** | *[Placeholder — e.g., 10:00 – 15:00 (registration from 09:30)]* |
-| **Location** | *[Placeholder — City, University / School Building, Room]* |
-| **Address** | *[Placeholder — Street Address, Postal Code, Lithuania]* |
-| **Eligibility** | *[Placeholder — Secondary school students (e.g., Grades 7–12)]* |
-| **Registration** | *[Placeholder — Registration link and deadline]* |
+| **Date** | Saturday, January 30, 2027 |
+| **Time** | 10:00 – 13:00 (registration opens at 9:30) |
+| **Location** | Šolomo Aleichemo gimnazija (J. I. Kraševskio g. 5, Vilnius, LT-08118, Lithuania) |
+| **Eligibility** | Secondary school students in Lithuania (under 20 on July 21, 2027; not enrolled in full-time higher education) |
+| **Registration** | Via [Google Form](https://forms.gle/5ejoJZDmaUHHsZkd9) |
 
-### What to Bring
+Full competition format, rules, and grading guidelines are available on the [Competition Format](/format) page.
 
-- A pen (blue or black ink) and optionally colored pencils or highlighters for marking patterns in data tables.
-- A valid student ID *(if required by the venue)*.
-- Water and a quiet snack.
+### How to Participate
 
-### Contact
+To join the competition, you need to complete the online registration via our [Google Form](https://forms.gle/5ejoJZDmaUHHsZkd9). Participation is entirely free, with no costs or additional fees for participants or schools.
 
-For questions about the schedule, venue, or registration, please contact *[Placeholder — info@example.lt]*.
+When filling out the form, please make sure that all your details are accurate and that you provide a valid email address, as we will use it to send you important updates.
+
+If you require any special arrangements, such as permission to use a bilingual dictionary, please indicate this in the relevant section of the form.
+
+Once you submit your registration, you will receive a confirmation email. Closer to the competition date, we will send a follow-up message with the exact schedule, venue details, and practical instructions for the day of the round.
+
+### Registration Deadline and Changes
+
+The registration deadline will be announced on the official Olympiad website and registration form. Registrations submitted after the deadline may not be accepted. Participants who are no longer able to attend are asked to inform the organizers as soon as possible.
+
+### Questions & Contact
+
+If you have any questions about the Olympiad, feedback, or ideas for collaboration, feel free to reach out to our team at [lietuvos.lingvistika@gmail.com](mailto:lietuvos.lingvistika@gmail.com).
+
+You can also follow our social media channels to stay updated:
+
+- **Facebook:** [Lithuanian Linguistics Olympiad](https://www.facebook.com/profile.php?id=61596565466497)
+- **Instagram:** *(coming soon)*
