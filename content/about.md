@@ -6,7 +6,7 @@ LiLO aims to revive Lithuania's tradition of Olympiad linguistics, which dates b
 
 All secondary school students in Lithuania are welcome to participate, whether you have solved linguistic puzzles before or are trying them for the first time. No prior knowledge of linguistics or foreign languages is required, just curiosity and a willingness to think outside the box.
 
-The Olympiad will take place on January 30, 2027, in Vilnius. Full details on the format, schedule, and registration are available on our [event page](/when-and-where). We look forward to welcoming you to the first Lithuanian Linguistics Olympiad!
+The Olympiad will take place on January 30, 2027, in Vilnius. Full details on the format, schedule, and registration are available on our [event page](/LiLO/when-and-where). We look forward to welcoming you to the first Lithuanian Linguistics Olympiad!
 
 ## What Are Linguistics Olympiads?
 
@@ -22,4 +22,4 @@ The history of Linguistics Olympiads dates back to 1965, when the first competit
 
 Lithuania joined the international movement in 2006, when its national team first competed at the IOL in Tartu. Although the country later had a long break from the competition, interest in Olympiad linguistics continued through the efforts of dedicated enthusiasts and open practice rounds. Now, we are excited to revive this tradition and bring Lithuania back to the international stage.
 
-Want to give it a try? Explore our collection of [sample problems](/problems), complete with solutions and explanations, and discover the world of linguistic puzzles for yourself!
+Want to give it a try? Explore our collection of [sample problems](/LiLO/problems), complete with solutions and explanations, and discover the world of linguistic puzzles for yourself!
