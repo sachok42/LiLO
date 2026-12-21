@@ -1,27 +1,27 @@
 # Lithuanian Linguistics Olympiad (LiLO) Website
 
-A minimalist, static website built with **Astro**, plain **CSS**, and standalone **Markdown** text files.
+A minimalist, bilingual (English & Lithuanian) static website built with **Astro**, plain **CSS**, and standalone **Markdown** text files.
 
 ## Editing Website Text
 
-Every visible block of text on the website lives in its own plain Markdown file inside [`content/`](./content/):
+Every visible block of text on the website lives in its own plain Markdown file inside [`content/en/`](./content/en/) (English) and [`content/lt/`](./content/lt/) (Lithuanian):
 
-| File | Where it appears |
+| File (`{lang}` = `en` or `lt`) | Where it appears |
 | :--- | :--- |
-| `content/hero.md` | Home page hero banner (title, subtitle, short intro) |
-| `content/about.md` | Home page "What is a Linguistics Olympiad?" section |
-| `content/home-overview.md` | Home page quick links section |
-| `content/format.md` | **Format** page (`/format`) |
-| `content/problems-intro.md` | Introduction on the **Sample Problems** page (`/problems`) |
-| `content/problems/*.md` | Individual sample problems and their matching `*-solution.md` files |
-| `content/event.md` | **When & Where** page (`/when-and-where`) |
-| `content/footer.md` | Footer across all pages |
+| `content/{lang}/hero.md` | Home page hero banner (title, subtitle, short intro) |
+| `content/{lang}/about.md` | Home page "What is a Linguistics Olympiad?" section |
+| `content/{lang}/home-overview.md` | Home page quick links section |
+| `content/{lang}/format.md` | **Format** page (`/format` and `/lt/format`) |
+| `content/{lang}/problems-intro.md` | Introduction on the **Sample Problems** page (`/problems` and `/lt/problems`) |
+| `content/{lang}/problems/*.md` | Individual sample problems and their matching `*-solution.md` files |
+| `content/{lang}/event.md` | **When & Where** page (`/when-and-where` and `/lt/when-and-where`) |
+| `content/{lang}/footer.md` | Footer across all pages |
 
 ### Adding a New Sample Problem
 
-1. Add a problem file in `content/problems/`, e.g. `04-ancient-greek.md` (with `title`, `topic`, `difficulty`, `author`, `source`, and `sourceUrl` at the top).
-2. Add its matching solution file: `04-ancient-greek-solution.md`.
-3. The `/problems` page loads and orders them automatically by filename — no code changes needed.
+1. Add a problem file in `content/en/problems/` and `content/lt/problems/`, e.g. `04-ancient-greek.md` (with `title`, `topic`, `difficulty`, `author`, `source`, and `sourceUrl` at the top).
+2. Add its matching solution files: `04-ancient-greek-solution.md` in both language folders.
+3. The `/problems` and `/lt/problems` pages load and order them automatically by filename — no code changes needed.
 
 ## Running Locally
 
@@ -30,7 +30,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:4321` in your browser. Any edit you save in `content/` reloads live.
+Open `http://localhost:4321/LiLO/` in your browser. Any edit you save in `content/` reloads live.
 
 ## Building for Deployment
 

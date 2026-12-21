@@ -1,0 +1,98 @@
+---
+import Layout from '../layouts/Layout.astro';
+import * as introEn from '../../content/en/problems-intro.md';
+import * as introLt from '../../content/lt/problems-intro.md';
+import { ui, type Lang } from '../i18n/ui';
+import type { MarkdownInstance } from 'astro';
+
+interface Props {
+  lang: Lang;
+}
+
+interface ProblemFrontmatter {
+  title: string;
+  topic: string;
+  difficulty: string;
+  author: string;
+  source: string;
+  sourceUrl?: string;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+const IntroContent = lang === 'lt' ? introLt.Content : introEn.Content;
+
+// Automatically load every problem and its matching *-solution.md file from content/{lang}/problems/
+const enProblemFiles = import.meta.glob<MarkdownInstance<ProblemFrontmatter>>(
+  '../../content/en/problems/*.md',
+  { eager: true }
+);
+const ltProblemFiles = import.meta.glob<MarkdownInstance<ProblemFrontmatter>>(
+  '../../content/lt/problems/*.md',
+  { eager: true }
+);
+const allProblemFiles = lang === 'lt' ? ltProblemFiles : enProblemFiles;
+
+const problemEntries = Object.entries(allProblemFiles)
+  .filter(([path]) => !path.endsWith('-solution.md'))
+  .sort(([a], [b]) => a.localeCompare(b))
+  .map(([path, mod]) => {
+    const solutionPath = path.replace(/\.md$/, '-solution.md');
+    const solutionMod = allProblemFiles[solutionPath];
+    return {
+      frontmatter: mod.frontmatter,
+      ProblemContent: mod.Content,
+      SolutionContent: solutionMod?.Content,
+    };
+  });
+---
+
+<Layout title={t.pages.problemsTitle} lang={lang} route="problems">
+  <section class="section">
+    <div class="container">
+      <div class="prose">
+        <IntroContent />
+      </div>
+
+      <div class="problem-list">
+        {problemEntries.map((item, index) => (
+          <article class="problem-card">
+            <header class="problem-header">
+              <div class="problem-meta">
+                <span>{t.problems.label(index + 1)}</span>
+                <span>·</span>
+                <span>{item.frontmatter.topic}</span>
+                <span>·</span>
+                <span>{item.frontmatter.difficulty}</span>
+              </div>
+              <h3 class="problem-title">{item.frontmatter.title}</h3>
+              <p class="problem-credit">
+                {t.problems.by} {item.frontmatter.author} —{' '}
+                {item.frontmatter.sourceUrl ? (
+                  <a href={item.frontmatter.sourceUrl} target="_blank" rel="noopener noreferrer">
+                    {item.frontmatter.source}
+                  </a>
+                ) : (
+                  item.frontmatter.source
+                )}
+              </p>
+            </header>
+
+            <div class="prose">
+              <item.ProblemContent />
+            </div>
+
+            {item.SolutionContent && (
+              <details class="solution-toggle">
+                <summary>{t.problems.showSolution}</summary>
+                <div class="solution-body prose">
+                  <item.SolutionContent />
+                </div>
+              </details>
+            )}
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

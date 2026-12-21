@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro';
+import * as formatEn from '../../content/en/format.md';
+import * as formatLt from '../../content/lt/format.md';
+import { ui, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const FormatContent = lang === 'lt' ? formatLt.Content : formatEn.Content;
+---
+
+<Layout title={ui[lang].pages.formatTitle} lang={lang} route="format">
+  <section class="section">
+    <div class="container prose">
+      <FormatContent />
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,62 @@
+---
+import Layout from '../layouts/Layout.astro';
+import * as heroEn from '../../content/en/hero.md';
+import * as heroLt from '../../content/lt/hero.md';
+import * as aboutEn from '../../content/en/about.md';
+import * as aboutLt from '../../content/lt/about.md';
+import * as overviewEn from '../../content/en/home-overview.md';
+import * as overviewLt from '../../content/lt/home-overview.md';
+import { getLocalizedHref, ui, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = ui[lang];
+
+const heroMd = lang === 'lt' ? heroLt : heroEn;
+const aboutMd = lang === 'lt' ? aboutLt : aboutEn;
+const overviewMd = lang === 'lt' ? overviewLt : overviewEn;
+
+const HeroContent = heroMd.Content;
+const AboutContent = aboutMd.Content;
+const OverviewContent = overviewMd.Content;
+
+const { title, subtitle } = heroMd.frontmatter as {
+  title: string;
+  subtitle: string;
+};
+---
+
+<Layout title={`${title} ${t.pages.homeTitleSuffix}`} lang={lang} route="">
+  <section class="hero">
+    <div class="container">
+      <h1>{title}</h1>
+      <p class="hero-subtitle">{subtitle}</p>
+      <div class="hero-body">
+        <HeroContent />
+      </div>
+      <div class="hero-actions">
+        <a href={getLocalizedHref(lang, 'problems')} class="btn btn-white">
+          {t.hero.ctaProblems}
+        </a>
+        <a href={getLocalizedHref(lang, 'when-and-where')} class="btn btn-outline-white">
+          {t.hero.ctaEvent}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container prose">
+      <AboutContent />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container prose">
+      <OverviewContent />
+    </div>
+  </section>
+</Layout>

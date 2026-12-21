@@ -1,0 +1,23 @@
+---
+import Layout from '../layouts/Layout.astro';
+import * as eventEn from '../../content/en/event.md';
+import * as eventLt from '../../content/lt/event.md';
+import { ui, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const EventContent = lang === 'lt' ? eventLt.Content : eventEn.Content;
+---
+
+<Layout title={ui[lang].pages.eventTitle} lang={lang} route="when-and-where">
+  <section class="section">
+    <div class="container">
+      <div class="event-box prose">
+        <EventContent />
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,32 +1,50 @@
 ---
 import '../styles/main.css';
-import * as footerMd from '../../content/footer.md';
+import * as footerEn from '../../content/en/footer.md';
+import * as footerLt from '../../content/lt/footer.md';
+import LanguageToggle from '../components/LanguageToggle.astro';
+import {
+  getBasePath,
+  getLocalizedHref,
+  getLocalizedPath,
+  ui,
+  type Lang,
+  type PageRoute,
+} from '../i18n/ui';
 
 interface Props {
   title: string;
   description?: string;
+  lang: Lang;
+  route: PageRoute;
 }
 
-const { title, description = 'Lithuanian Linguistics Olympiad (LiLO) — competition format, sample problems, and event details.' } = Astro.props;
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const { lang, route, title, description = ui[lang].defaultDescription } = Astro.props;
+const t = ui[lang];
+const base = getBasePath();
 const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
-const FooterContent = footerMd.Content;
+const FooterContent = lang === 'lt' ? footerLt.Content : footerEn.Content;
 
-const navLinks = [
-  { href: `${base}/`, path: base || '/', label: 'Home' },
-  { href: `${base}/format`, path: `${base}/format`, label: 'Format' },
-  { href: `${base}/problems`, path: `${base}/problems`, label: 'Sample Problems' },
-  { href: `${base}/when-and-where`, path: `${base}/when-and-where`, label: 'When & Where' },
+const navLinks: Array<{ route: PageRoute; label: string }> = [
+  { route: '', label: t.nav.home },
+  { route: 'format', label: t.nav.format },
+  { route: 'problems', label: t.nav.problems },
+  { route: 'when-and-where', label: t.nav.event },
 ];
+
+const enHref = getLocalizedHref('en', route);
+const ltHref = getLocalizedHref('lt', route);
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="alternate" hreflang="en" href={enHref} />
+    <link rel="alternate" hreflang="lt" href={ltHref} />
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -38,21 +56,29 @@ const navLinks = [
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a href={`${base}/`} class="brand">
+        <a href={getLocalizedHref(lang, '')} class="brand">
           <span class="brand-mark">LiLO</span>
-          <span class="brand-name">Lithuanian Linguistics Olympiad</span>
+          <span class="brand-name">{t.brandName}</span>
         </a>
-        <nav class="site-nav" aria-label="Main navigation">
-          {navLinks.map((link) => (
-            <a
-              href={link.href}
-              class={currentPath === link.path ? 'active' : undefined}
-              aria-current={currentPath === link.path ? 'page' : undefined}
-            >
-              {link.label}
-            </a>
-          ))}
-        </nav>
+        <div class="header-controls">
+          <nav class="site-nav" aria-label={t.navLabel}>
+            {navLinks.map((link) => {
+              const href = getLocalizedHref(lang, link.route);
+              const path = getLocalizedPath(lang, link.route);
+              const isActive = currentPath === path;
+              return (
+                <a
+                  href={href}
+                  class={isActive ? 'active' : undefined}
+                  aria-current={isActive ? 'page' : undefined}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
+          </nav>
+          <LanguageToggle lang={lang} route={route} />
+        </div>
       </div>
     </header>
 
