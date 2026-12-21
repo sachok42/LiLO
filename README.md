@@ -30,7 +30,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:4321/LiLO/` in your browser. Any edit you save in `content/` reloads live.
+Open `http://localhost:4321/` in your browser. Any edit you save in `content/` reloads live.
 
 ## Building for Deployment
 

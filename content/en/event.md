@@ -8,7 +8,7 @@
 | **Eligibility** | Secondary school students in Lithuania (under 20 on July 21, 2027; not enrolled in full-time higher education) |
 | **Registration** | Via [Google Form](https://forms.gle/5ejoJZDmaUHHsZkd9) |
 
-Full competition format, rules, and grading guidelines are available on the [Competition Format](/LiLO/format) page.
+Full competition format, rules, and grading guidelines are available on the [Competition Format](/format) page.
 
 ### How to Participate
 
