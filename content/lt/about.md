@@ -6,7 +6,7 @@ LiLO tikslas – atgaivinti olimpiadinės lingvistikos tradiciją Lietuvoje, pra
 
 Dalyvauti kviečiami visi Lietuvos bendrojo ugdymo mokyklų mokiniai – tiek tie, kurie jau yra sprendę lingvistinius uždavinius, tiek tie, kurie juos išbandys pirmą kartą. Jokių išankstinių lingvistikos ar užsienio kalbų žinių nereikia – užtenka smalsumo ir noro mąstyti nestandartiškai.
 
-Olimpiada vyks 2027 m. sausio 30 d. Vilniuje. Visą informaciją apie formatą, tvarkaraštį ir registraciją rasite mūsų [renginio puslapyje](/when-and-where). Nekantraujame jūsų sulaukti pirmojoje Lietuvos lingvistikos olimpiadoje!
+Olimpiada vyks 2027 m. sausio 30 d. Vilniuje. Visą informaciją apie formatą, tvarkaraštį ir registraciją rasite mūsų [renginio puslapyje](/lt/when-and-where). Nekantraujame jūsų sulaukti pirmojoje Lietuvos lingvistikos olimpiadoje!
 
 ## Kas yra lingvistikos olimpiados?
 
@@ -22,4 +22,4 @@ Lingvistikos olimpiadų istorija prasidėjo 1965 m., kai kalbininko Andrejaus Za
 
 Lietuva prie tarptautinio judėjimo prisijungė 2006 m., kai šalies rinktinė pirmą kartą varžėsi IOL Tartu mieste. Nors vėliau šalis ilgam padarė pertrauką, susidomėjimas olimpiadine lingvistika išliko atsidavusių entuziastų ir atvirų treniruočių dėka. Dabar džiaugiamės galėdami atgaivinti šią tradiciją ir sugrąžinti Lietuvą į tarptautinę areną.
 
-Norite išbandyti jėgas? Peržiūrėkite mūsų [pavyzdinių užduočių](/problems) rinkinį su sprendimais bei paaiškinimais ir atraskite lingvistinių galvosūkių pasaulį patys!
+Norite išbandyti jėgas? Peržiūrėkite mūsų [pavyzdinių užduočių](/lt/problems) rinkinį su sprendimais bei paaiškinimais ir atraskite lingvistinių galvosūkių pasaulį patys!

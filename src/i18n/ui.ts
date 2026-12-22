@@ -71,7 +71,7 @@ export function getBasePath(): string {
 
 export function getLocalizedHref(lang: Lang, route: PageRoute): string {
   const base = getBasePath();
-  const langPrefix = lang === 'en' ? '/en' : '';
+  const langPrefix = `/${lang}`;
   if (!route) {
     return `${base}${langPrefix}/`;
   }

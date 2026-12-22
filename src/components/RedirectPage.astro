@@ -1,0 +1,29 @@
+---
+import { getLocalizedHref, type PageRoute } from '../i18n/ui';
+
+interface Props {
+  route: PageRoute;
+}
+
+const { route } = Astro.props;
+const target = getLocalizedHref('lt', route);
+const canonicalUrl = new URL(target, Astro.site).toString();
+---
+
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <link rel="canonical" href={canonicalUrl} />
+    <title>Lietuvos lingvistikos olimpiada (LiLO)</title>
+    <script is:inline define:vars={{ target }}>
+      window.location.replace(target);
+    </script>
+  </head>
+  <body>
+    <p>
+      Nukreipiama į <a href={target}>{target}</a>…
+    </p>
+  </body>
+</html>
