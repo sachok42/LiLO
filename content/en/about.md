@@ -1,18 +1,16 @@
 ## About LiLO
 
-The Lithuanian Linguistics Olympiad (LiLO) is a national individual competition for secondary school students in Lithuania who are interested in languages and enjoy unconventional intellectual challenges.
+The Lithuanian Linguistics Olympiad (LiLO) is a national individual competition for secondary school students in Lithuania who are curious about languages and enjoy unconventional intellectual challenges.
 
-LiLO aims to revive Lithuania's tradition of Olympiad linguistics, which dates back to 2006, when the country's first team competed at the [International Linguistics Olympiad (IOL)](https://ioling.org/) in Tartu. After a long pause in Lithuania's participation on the international stage, this initiative gives the tradition a new beginning, giving students a chance to explore the science of language by solving puzzles based on languages from around the globe. In the long term, we aim to establish a national selection process and enable Lithuania to participate in the International Linguistics Olympiad (IOL).
+Designed to revive Lithuania's presence in Olympiad linguistics, LiLO invites students to explore the hidden mechanics of human language through puzzles from around the world. Beyond being an exciting mental workout, the competition also serves as the national selection round to form Lithuania's team for the 24th International Linguistics Olympiad (IOL 2027), which will take place in Bangkok, Thailand, from July 21 to 28, 2027. More information about the international competition can be found on the [official IOL website (ioling.org)](https://ioling.org/).
 
-All secondary school students in Lithuania are welcome to participate, whether you have solved linguistic puzzles before or are trying them for the first time. No prior knowledge of linguistics or foreign languages is required, just curiosity and a willingness to think outside the box.
+All secondary school students in Lithuania are welcome to participate, whether you have solved linguistic puzzles before or are trying them for the first time. All it takes is curiosity and a willingness to think outside the box.
 
-The Olympiad will take place on January 30, 2027, in Vilnius. Full details on the format, schedule, and registration are available on our [event page](/en/when-and-where). We look forward to welcoming you to the first Lithuanian Linguistics Olympiad!
+The Olympiad will take place on January 30, 2027, in Vilnius. Full details on the format, schedule, and registration are available on our [event page](/en/when-and-where). We look forward to welcoming you to the inaugural Lithuanian Linguistics Olympiad!
 
-## What Are Linguistics Olympiads?
+## What are linguistics olympiads?
 
 Linguistics Olympiads are intellectual competitions for students where participants solve unconventional language puzzles. In format, they are similar to mathematics and computer science Olympiads, but instead of numbers and algorithms, participants work with linguistic data.
-
-### What Do the Problems Look Like?
 
 Participants are given a set of words, phrases, or short texts in an unfamiliar language, along with their translations. By comparing the examples, they have to work out the underlying patterns in word formation, grammar, sound changes, or numeral systems, and then apply those rules to new cases.
 

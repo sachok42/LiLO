@@ -49,30 +49,21 @@ Finally, keep your work neat and structure your explanations clearly so the Jury
 
 ### Evaluation and Results
 
-Solutions are graded anonymously by the Jury according to predefined marking criteria. Points are awarded for both correct answers and clear, valid explanations. (Each problem is worth a maximum of 20 points, and scores are summed up to determine the final ranking?) All participants are evaluated using the same standards regardless of whether they write in Lithuanian or English.
+Solutions are graded anonymously using predefined marking criteria, with identical standards applied to both Lithuanian and English papers. Points are awarded for both correct answers and clear, valid explanations in each problem. Official scores and rankings will be published on our website within 14 working days after the competition.
 
-Winners and prize-winners (1st, 2nd, and 3rd degree diplomas) are determined by total score. Participants with the same total score share the same rank. If a tie occurs for the final spot on the national team for IOL 2027, the Jury will decide the tie-breaker based on individual problem scores or an additional short task.
+Written appeals regarding grading may be submitted via email to [lietuvos.lingvistika@gmail.com](mailto:lietuvos.lingvistika@gmail.com) within 5 days of result publication. Each appeal must specify the exact problem and part of the solution being challenged. Following review against the official marking scheme, the score may remain unchanged, increase, or decrease.
 
-Official scores and rankings will be published on our website within 14 working days after the competition. Written appeals regarding grading may be submitted via email to [lietuvos.lingvistika@gmail.com](mailto:lietuvos.lingvistika@gmail.com) within 5 days after the official results are published.
+Winners and prize-winners (1st, 2nd, and 3rd degree diplomas) are determined by total scores. Participants with equal scores share the same overall rank, except when breaking ties for the national team.
 
-Based on the final ranking of LiLO, the top 4 eligible students will be invited to represent Lithuania at the International Linguistics Olympiad (IOL 2027), subject to confirmed funding and organizational support.
+Based on the final ranking of LiLO, the top 4 eligible students will be invited to represent Lithuania at the International Linguistics Olympiad (IOL 2027), taking place on July 21–28, 2027, in Bangkok, Thailand. The next highest-ranked eligible participants may be designated as reserve candidates to replace any selected student who withdraws or becomes ineligible.
 
-### Scoring and Ranking
+We aim to cover all trip and participation costs through grants and sponsors so the team members do not have to pay. However, because funding can't always be guaranteed upfront, we will update the selected finalists on the final budget and let them know if any contribution is needed.
 
-All submitted solutions will be evaluated according to an official marking scheme prepared by the Jury before the grading process. Each problem will be assessed independently, with points awarded for correct answers and valid explanations, including partial solutions. The final score of each participant will be calculated by summing the points awarded across all problems.
+### National Team Tie-Breaking Procedure
 
-In the event of equal total scores, participants will share the same position in the overall ranking, except where a tie-breaking procedure is necessary to determine eligibility for the national team.
+If a tie occurs for the final qualifying spot(s) on the national team, it is broken in the following strict order:
 
-### Appeals Procedure
-
-All appeals must clearly identify the problem and the specific part of the participant's solution being challenged. Appeals will be reviewed by the Jury, which will reconsider the relevant grading according to the official marking scheme. The Jury's decision following the review will be communicated to the participant. An appeal may result in the score remaining unchanged, increasing, or decreasing if an error is identified.
-
-### National Team Reserves and Replacements
-
-In addition to the four students selected to represent Lithuania at the International Linguistics Olympiad, the next highest-ranked eligible participant(s) may be designated as reserve candidates. If a selected participant withdraws, becomes ineligible, or is otherwise unable to participate, a reserve candidate may be invited to take their place, following the final ranking of LiLO. The number of reserve candidates and the procedure for their appointment will be determined by the organizers. Participation in the national team remains subject to eligibility requirements and confirmed funding and organizational support.
-
-### Jury Composition and Responsibilities
-
-The Jury is responsible for preparing or approving the competition problems and marking schemes, evaluating participants' solutions, determining the final results, and reviewing appeals. Jury members must perform their duties impartially and consistently, applying the same evaluation standards to all participants. Any Jury member with a personal or professional conflict of interest involving a participant must disclose it and refrain from evaluating that participant's work where appropriate.
-
-The Jury is responsible for ensuring that all scoring decisions are based on the published competition rules and established marking criteria. Its decisions concerning the evaluation of solutions and appeals must be documented appropriately.
+1. Higher number of problems solved for 100% of the maximum points.
+2. Higher percentage score on the single most difficult problem (defined objectively by the lowest average percentage score among all participants; if averages tie, the higher-numbered problem takes precedence), followed by the second most difficult problem, and so on.
+3. Higher total points awarded specifically for explanations/justifications rather than final answers alone (if applicable to the rubric).
+4. Only if a tie still persists will the Jury administer an additional supervised tie-breaker task.

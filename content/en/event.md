@@ -1,4 +1,4 @@
-## Event Info
+## Event Info and Rules
 
 | Detail | Information |
 | :--- | :--- |
@@ -6,7 +6,7 @@
 | **Time** | 10:00 – 13:00 (registration opens at 9:30) |
 | **Location** | Šolomo Aleichemo gimnazija (J. I. Kraševskio g. 5, Vilnius, LT-08118, Lithuania) |
 | **Eligibility** | Secondary school students in Lithuania (under 20 on July 21, 2027; not enrolled in full-time higher education) |
-| **Registration** | Via [Google Form](https://forms.gle/5ejoJZDmaUHHsZkd9) |
+| **Registration** | Via [Google Form](https://forms.gle/5ejoJZDmaUHHsZkd9) (open through January 23, 2027) |
 
 Full competition format, rules, and grading guidelines are available on the [Competition Format](/en/format) page.
 
@@ -22,7 +22,7 @@ Once you submit your registration, you will receive a confirmation email. Closer
 
 ### Registration Deadline and Changes
 
-The registration deadline will be announced on the official Olympiad website and registration form. Registrations submitted after the deadline may not be accepted. Participants who are no longer able to attend are asked to inform the organizers as soon as possible.
+Registration is open through January 23, 2027 (until 23:59 EET). Submissions after this deadline may not be accepted. If you can no longer attend or need to update your details, please contact the organizers as soon as possible.
 
 ### Questions & Contact
 
