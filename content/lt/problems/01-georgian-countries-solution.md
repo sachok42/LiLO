@@ -1,19 +1,21 @@
-**(a)**
+#### Sprendimas
 
-| Gruzinų k. | Lietuvių k. |
+| Gruzinų kalba | Lietuvių kalba |
 | :--- | :--- |
 | არგენტინა | Argentina |
 | კოლუმბია | Kolumbija |
 
-#### Komentaras
+#### Paaiškinimas
 
-Šioje užduotyje reikia iššifruoti kitą abėcėlę. Galima pastebėti, kad žodis *Peru* gruzinų kalba turi tiek pat raidžių kaip ir lietuvių kalboje (`პერუ`), o pasikartojanti raidė *u* (`უ`) žodyje *Urugvajus* (`ურუგვაი`, be lietuviškos galūnės *-us* ir *j*) patvirtina, kad gruzinų kalba rašoma iš kairės į dešinę. Todėl šias raides galime susieti vieną su kita. Nors žodis *Brazilija* gruzinų kalba rašomas be *j* (`ბრაზილია`), iš kitų dviejų pavadinimų jau žinome dalį raidžių:
+Šioje užduotyje tereikia iššifruoti kitokią abėcėlę. Tam galima pastebėti, kad *Peru* gruzinų kalba turi tiek pat simbolių, kiek ir jo vertimas; be to, pasikartojanti raidė *u* žodyje *Urugvajus* (pirma ir trečia raidės) leidžia suprasti, kad gruzinų kalba rašoma iš kairės į dešinę ir kiekvienas simbolis atitinka vieną garsą (raidę). Taip pat matome, kad žodis *Urugvajus* gruzinų kalba neturi lietuviškos galūnės *-us* (skamba kaip *Urugvai*), todėl galime sudaryti tiesioginį atitikmenų ryšį.
+
+Žodis *Brazilija* gruzinų kalba taip pat neturi lietuviškos galūnės (skamba kaip *Brazilia*), tačiau iš kitų dviejų pavadinimų jau žinome kai kurias raides:
 
 ```text
 _ R A _ I _ I A
 ```
 
-Tai atitinka *Brazilija* (be *j* tarp *i* ir *a*). Turėdami šias raides, galime atpažinti kitų dviejų šalių pavadinimus:
+Tai akivaizdžiai atitinka *Brazilija*. Remdamiesi šiomis raidėmis, galime atspėti kitų dviejų valstybių pavadinimus:
 
 ```text
 A R G E _ _ I _ A

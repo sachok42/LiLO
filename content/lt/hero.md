@@ -1,6 +1,6 @@
 ---
 title: Lietuvos lingvistikos olimpiada
-subtitle: Spręskite pasaulio kalbų uždavinius pasitelkdami vien logiką.
+subtitle: Spręsk pasaulio kalbų galvosūkius pasitelkdamas vien logiką.
 ---
 
-Jokių išankstinių lingvistikos ar užsienio kalbų žinių nereikia. Kiekvienoje užduotyje pateikti visi reikiami duomenys – jūsų tikslas yra atrasti paslėptus dėsningumus ir paaiškinti, kaip veikia kalba.
+Išankstinės lingvistikos ar užsienio kalbų žinios nereikalingos. Kiekvienoje užduotyje pateikiami visi reikalingi duomenys – tavo tikslas yra atskleisti paslėptus dėsningumus ir paaiškinti, kaip veikia kalba.

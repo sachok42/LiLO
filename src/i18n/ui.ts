@@ -51,8 +51,8 @@ export const ui = {
       eventTitle: 'Kada ir kur — Lietuvos lingvistikos olimpiada (LiLO)',
     },
     hero: {
-      ctaProblems: 'Išbandykite užduotis',
-      ctaEvent: 'Kada ir kur',
+      ctaProblems: 'Išbandyk pavyzdines užduotis',
+      ctaEvent: 'Kada ir kur vyks olimpiada',
     },
     problems: {
       label: (index: number) => `${index} užduotis`,

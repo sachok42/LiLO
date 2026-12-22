@@ -1,15 +1,15 @@
 ---
-title: Šalys gruzinų kalba
+title: "Gruzinų kalba: Pietų Amerikos valstybės"
 topic: Rašto sistemos
-difficulty: Lengvas
+difficulty: Lengva
 author: Bruno L’Astorina
 source: Brazilijos lingvistikos olimpiada 2016 (IOL pavyzdinės užduotys)
 sourceUrl: https://ioling.org/problems/samples/
 ---
 
-Pateikti kelių Pietų Amerikos šalių pavadinimai gruzinų kalba ir jų vertimai į lietuvių kalbą:
+Toliau pateikiami kai kurių Pietų Amerikos valstybių pavadinimai gruzinų kalba ir jų vertimai į lietuvių kalbą:
 
-| Gruzinų k. | Lietuvių k. |
+| Gruzinų kalba | Lietuvių kalba |
 | :--- | :--- |
 | ბრაზილია | Brazilija |
 | პერუ | Peru |
@@ -17,4 +17,4 @@ Pateikti kelių Pietų Amerikos šalių pavadinimai gruzinų kalba ir jų vertim
 | არგენტინა | ? |
 | კოლუმბია | ? |
 
-**(a)** Kokie yra dviejų neišverstų šalių pavadinimai lietuvių kalba?
+**(a)** Kokie yra dviejų neišverstų valstybių pavadinimai lietuvių kalba?

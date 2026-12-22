@@ -1,78 +1,73 @@
 ## Olimpiados formatas
 
-Olimpiadą sudaro vienas individualus turas raštu, trunkantis 3 valandas. Dalyviai gauna atspausdintą užduočių sąsiuvinį su savarankiškų lingvistinių uždavinių rinkiniu.
+Olimpiadą sudaro vienas individualus rašytinis turas, trunkantis 3 valandas. Dalyviams pateikiamas spausdintas užduočių sąsiuvinis su savarankiškai išsprendžiamomis lingvistinėmis užduotimis.
 
-Užduočių sąsiuviniai pateikiami lietuvių arba anglų kalba. Pageidaujamą užduočių kalbą būtina pasirinkti registracijos metu.
+Užduočių sąsiuviniai bus pateikiami lietuvių arba anglų kalba. Registracijos metu turėsi pasirinkti pageidaujamą užduočių kalbą.
 
 ### Priemonės ir leidžiami daiktai
 
-Dalyviai turi atsinešti savo rašymo priemones. Prašome naudoti standartinių spalvų rašiklius, kad vertinimo komisija galėtų aiškiai perskaityti jūsų darbą. Juodraščių lapais pasirūpins organizatoriai.
+Dalyviai turi atsinešti savo rašymo priemones. Prašome naudoti įprastas rašalo spalvas, kad vertinimo komisija galėtų aiškiai perskaityti darbus. Juodraštinis popierius bus suteiktas organizatorių.
 
-Leidžiama atsinešti nedidelių užkandžių ir gėrimų, jei jie nekelia triukšmo ir netrukdo kitiems dalyviams.
+Leidžiama turėti nedidelių užkandžių ir gėrimų, jei jie yra tylūs ir netrukdo kitiems dalyviams.
 
-Dalyviai, kuriems pasirinkta olimpiados kalba nėra gimtoji, gali prašyti leidimo naudotis spausdintu dvikalbiu žodynu. Tai būtina nurodyti registracijos metu, o konkretų žodyną iš anksto turi patvirtinti organizatoriai.
+Dalyviai, kuriems pasirinkta olimpiados kalba nėra gimtoji, gali prašyti leidimo naudotis spausdintu dvikalbiu žodynu. Apie tai būtina nurodyti registracijos metu, o konkretus žodynas turi būti iš anksto patvirtintas organizatorių.
 
-### Elgesio ir sąžiningo dalyvavimo taisyklės
+### Elgesys ir sąžiningas dalyvavimas
 
 Siekiant užtikrinti sąžiningas ir vienodas sąlygas visiems, dalyviai privalo laikytis šių taisyklių:
 
-1. Visi dalyviai sprendimus turi atlikti visiškai savarankiškai. Bendrauti su kitais dalyviais ar gauti pagalbą iš šalies draudžiama.
-2. Griežtai draudžiama naudotis mobiliaisiais telefonais, išmaniaisiais laikrodžiais, internetu, ryšio priemonėmis, dirbtinio intelekto įrankiais ir bet kokia neleistina informacine medžiaga. Turo metu visi elektroniniai įrenginiai turi būti išjungti ir padėti į šalį.
-3. Draudžiama fotografuoti, kopijuoti, platinti ar viešai aptarinėti olimpiados užduotis, kol organizatoriai jų oficialiai nepaskelbė.
-4. Dalyviai privalo vykdyti visus organizatorių ir prižiūrėtojų nurodymus, gerbti kitus dalyvius bei priimančios mokyklos turtą ir nedelsiant priduoti darbus pasibaigus laikui.
+1. Visi dalyviai užduotis turi spręsti tik individualiai. Bendrauti su kitais dalyviais ar gauti išorinę pagalbą draudžiama.
+2. Mobilieji telefonai, išmanieji laikrodžiai, interneto prieiga, išorinės ryšio priemonės, dirbtinio intelekto įrankiai ir bet kokia neleistina informacinė medžiaga yra griežtai draudžiami. Visi elektroniniai prietaisai olimpiados metu turi būti išjungti ir padėti į šalį.
+3. Negalima fotografuoti, kopijuoti, dalytis olimpiados užduotimis ar viešai jas aptarinėti, kol organizatoriai oficialiai nepaskelbs jų.
+4. Dalyviai privalo laikytis organizatorių ir prižiūrėtojų nurodymų, gerbti kitus dalyvius bei mokyklos, kurioje vyksta olimpiada, turtą ir nedelsdami pateikti savo darbus pasibaigus laikui.
 
-Bet koks bandymas įgyti nesąžiningą pranašumą, trukdyti kito dalyvio darbui ar pažeisti taisykles, priklausomai nuo pažeidimo sunkumo, gali lemti įspėjimą, susijusių atsakymų anuliavimą arba neatidėliotiną diskvalifikaciją.
+Bet koks bandymas įgyti nesąžiningą pranašumą, trukdyti kitam dalyviui dirbti ar pažeisti taisykles gali užtraukti įspėjimą, atitinkamų atsakymų anuliavimą arba neatidėliotiną diskvalifikaciją, atsižvelgiant į pažeidimo sunkumą.
 
-### Kaip rašyti sprendimus
+### Kaip pateikti sprendimus
 
-Lingvistikos olimpiadose kalbos taisyklių paaiškinimas yra toks pat svarbus kaip ir galutinis vertimas ar atsakymas. Jei užduotyje aiškiai nenurodyta kitaip, vien užpildyti praleistas vietas nepakanka. Norėdami surinkti visus balus, turite aprašyti visus atrastus dėsningumus ir taisykles (pavyzdžiui, kaip sudaromi žodžiai, kaip veikia gramatika ar kokia yra sakinio žodžių tvarka).
+Lingvistikos olimpiadose kalbos taisyklių paaiškinimas yra toks pat svarbus kaip galutinis vertimas ar atsakymas. Jei užduotyje aiškiai nenurodyta kitaip, vien užpildyti tuščias vietas nepakanka. Norėdamas gauti visus taškus, turi aprašyti visus nustatytus dėsningumus ir taisykles, pavyzdžiui, kaip sudaromi žodžiai, kaip veikia gramatika ar kokia yra sakinio struktūra.
 
-Rašydami paaiškinimą sutelkite dėmesį į tai, *kokios* yra taisyklės, o ne į tai, *kaip* jas atradote. Nereikia žingsnis po žingsnio įrodinėti savo samprotavimų eigos ar vardyti, kuriuos pavyzdžius lyginote.
+Rašydamas paaiškinimą sutelk dėmesį į pačias taisykles, o ne į tai, kaip jas nustatei. Nereikia žingsnis po žingsnio įrodinėti savo logikos ar išvardyti, kuriuos pavyzdžius lyginai.
 
-Užuot rašę:
+Užuot rašęs:
 
-> „Palyginus 3 ir 8 pavyzdžius, kuriuose veiksmažodis baigiasi *-ka*, o vertimas yra būtojo laiko, galima padaryti išvadą, kad būtasis laikas sudaromas prie veiksmažodžio kamieno pridedant *-ka*“,
+> „Palyginę 3 ir 8 pavyzdžius, kuriuose veiksmažodis baigiasi *-ka*, o vertimas yra būtojo laiko, galime daryti išvadą, kad būtasis laikas sudaromas prie veiksmažodžio kamieno pridedant *-ka*.“
 
-paprasčiausiai parašykite:
+Tiesiog parašyk:
 
 > „Veiksmažodžių būtasis laikas sudaromas prie veiksmažodžio kamieno pridedant *-ka*.“
 
-Tiksli jūsų užrašų forma neturi įtakos galutiniam įvertinimui, todėl trumpi teiginiai, lentelės ar formulės, pavyzdžiui:
+Tikslus paaiškinimų formatas galutiniam rezultatui įtakos neturi, todėl trumpos taisyklės, lentelės ar formulės, pavyzdžiui:
 
 > `Būtasis laikas = veiksmažodžio kamienas + -ka`
 
-tiesiog padės sutaupyti brangaus laiko turo metu.
+padės sutaupyti brangaus laiko olimpiados metu.
 
-Net jei negalite išspręsti visos užduoties, būtinai užrašykite kiekvieną pastebėtą dėsningumą, morfemą ar taisyklę – už pagrįstus pastebėjimus visada skiriami daliniai balai.
+Net jei nepavyksta išspręsti visos užduoties, būtinai užrašyk kiekvieną nustatytą dėsningumą, morfemą ar taisyklę, nes už teisingai nustatytus dėsningumus visada skiriami daliniai taškai.
 
-Galiausiai, rašykite tvarkingai ir aiškiai struktūruokite paaiškinimus, kad vertinimo komisija galėtų lengvai perskaityti ir suprasti jūsų mintis. Priešingu atveju negalėsime skirti balų už jūsų atradimus.
+Galiausiai, tvarkingai atlik darbą ir aiškiai struktūruok paaiškinimus, kad vertinimo komisija galėtų lengvai perskaityti ir suprasti tavo argumentus. Priešingu atveju negalėsime skirti taškų už tavo atradimus.
 
 ### Vertinimas ir rezultatai
 
-Sprendimus anonimiškai vertina vertinimo komisija pagal iš anksto parengtus vertinimo kriterijus. Balai skiriami tiek už teisingus atsakymus, tiek už aiškius, pagrįstus paaiškinimus. (Kiekviena užduotis vertinama daugiausia 20 balų, o galutinis reitingas nustatomas susumavus balus?) Visi dalyviai vertinami pagal tuos pačius standartus, nepriklausomai nuo to, ar jie rašo lietuvių, ar anglų kalba.
+Sprendimai vertinami anonimiškai pagal iš anksto nustatytus vertinimo kriterijus, taikant vienodus standartus lietuvių ir anglų kalbomis pateiktoms užduotims. Taškai skiriami tiek už teisingus atsakymus, tiek už aiškius ir pagrįstus paaiškinimus kiekvienoje užduotyje.
 
-Nugalėtojai ir prizininkai (I, II ir III laipsnio diplomai) nustatomi pagal bendrą balų sumą. Vienodą balų sumą surinkę dalyviai dalijasi ta pačia vieta. Jei susiklosto lygiosios dėl paskutinės vietos Lietuvos rinktinėje į IOL 2027, vertinimo komisija lygiasias išsprendžia remdamasi atskirų užduočių rezultatais arba papildoma trumpa užduotimi.
+Oficialūs rezultatai ir reitingai bus paskelbti mūsų interneto svetainėje per 14 darbo dienų po olimpiados.
 
-Oficialūs balai ir reitingai bus paskelbti mūsų svetainėje per 14 darbo dienų po olimpiados. Raštiškas apeliacijas dėl vertinimo galima pateikti el. paštu [lietuvos.lingvistika@gmail.com](mailto:lietuvos.lingvistika@gmail.com) per 5 dienas nuo oficialių rezultatų paskelbimo.
+Rašytines apeliacijas dėl vertinimo galima pateikti el. paštu [lietuvos.lingvistika@gmail.com](mailto:lietuvos.lingvistika@gmail.com) per 5 dienas nuo rezultatų paskelbimo. Kiekvienoje apeliacijoje turi būti nurodyta konkreti užduotis ir ginčijama sprendimo dalis. Peržiūrėjus apeliaciją pagal oficialius vertinimo kriterijus, rezultatas gali likti nepakitęs, padidėti arba sumažėti.
 
-Pagal galutinį LiLO reitingą 4 geriausiai pasirodę reikalavimus atitinkantys mokiniai bus pakviesti atstovauti Lietuvai Tarptautinėje lingvistikos olimpiadoje (IOL 2027), jei bus užtikrintas finansavimas ir organizacinė parama.
+Nugalėtojai ir prizininkai (I, II ir III laipsnio diplomų laureatai) nustatomi pagal bendrą taškų skaičių. Vienodą taškų skaičių surinkę dalyviai užima tą pačią vietą bendrame reitinge, išskyrus atvejus, kai sprendžiama dėl nacionalinės komandos atrankos.
 
-### Balų skaičiavimas ir reitingavimas
+Pagal galutinę LiLO rezultatų lentelę keturi geriausiai pasirodę reikalavimus atitinkantys mokiniai bus pakviesti atstovauti Lietuvai tarptautinėje lingvistikos olimpiadoje (IOL 2027), kuri vyks 2027 m. liepos 21–28 d. Bankoke, Tailande.
 
-Visi pateikti sprendimai bus vertinami pagal oficialią vertinimo schemą, kurią vertinimo komisija parengia prieš vertinimo procesą. Kiekviena užduotis vertinama atskirai, skiriant balus už teisingus atsakymus ir pagrįstus paaiškinimus, įskaitant dalinius sprendimus. Galutinis kiekvieno dalyvio rezultatas apskaičiuojamas susumavus už visas užduotis skirtus balus.
+Kiti aukščiausias vietas užėmę reikalavimus atitinkantys dalyviai gali būti paskirti atsarginiais kandidatais ir pakeisti atrinktus komandos narius, jei šie atsisakytų dalyvauti arba nebeatitiktų dalyvavimo reikalavimų.
 
-Surinkus vienodą bendrą balų sumą, dalyviai bendrame reitinge dalijasi ta pačia vieta, išskyrus atvejus, kai būtina lygiųjų sprendimo procedūra nustatant teisę patekti į nacionalinę rinktinę.
+Siekiame visas kelionės ir dalyvavimo išlaidas padengti iš dotacijų ir rėmėjų lėšų, kad komandos nariams nereikėtų mokėti patiems. Tačiau kadangi finansavimas ne visada gali būti garantuotas iš anksto, atrinkti komandos kandidatai bus informuoti apie galutinį biudžetą ir, jei reikės, apie galimą jų finansinį prisidėjimą.
 
-### Apeliacijų tvarka
+### Nacionalinės komandos atrankos lygiųjų sprendimo tvarka
 
-Visose apeliacijose turi būti aiškiai nurodyta užduotis ir konkreti ginčijama dalyvio sprendimo dalis. Apeliacijas nagrinėja vertinimo komisija, kuri iš naujo įvertina atitinkamą sprendimo dalį pagal oficialią vertinimo schemą. Po peržiūros priimtas komisijos sprendimas pranešamas dalyviui. Išnagrinėjus apeliaciją, balas gali likti nepakitęs, padidėti arba, nustačius klaidą, sumažėti.
+Jei dėl paskutinės (-ių) vietos (-ų) nacionalinėje komandoje susidaro lygiosios, jos sprendžiamos tokia griežta tvarka:
 
-### Nacionalinės rinktinės atsarginiai nariai ir pakeitimai
-
-Be keturių mokinių, atrinktų atstovauti Lietuvai Tarptautinėje lingvistikos olimpiadoje, kitas (-i) aukščiausias vietas užėmęs (-ę) reikalavimus atitinkantis (-ys) dalyvis (-iai) gali būti paskirti atsarginiais kandidatais. Jei atrinktas dalyvis atsisako, nebeatitinka reikalavimų arba dėl kitų priežasčių negali dalyvauti, jo vietą pagal galutinį LiLO reitingą gali užimti atsarginis kandidatas. Atsarginių kandidatų skaičių ir jų skyrimo tvarką nustato organizatoriai. Dalyvavimas nacionalinėje rinktinėje priklauso nuo tinkamumo reikalavimų bei patvirtinto finansavimo ir organizacinės paramos.
-
-### Vertinimo komisijos sudėtis ir atsakomybė
-
-Vertinimo komisija atsako už olimpiados užduočių ir vertinimo schemų parengimą arba patvirtinimą, dalyvių sprendimų vertinimą, galutinių rezultatų nustatymą ir apeliacijų nagrinėjimą. Komisijos nariai privalo atlikti savo pareigas nešališkai ir nuosekliai, visiems dalyviams taikydami tuos pačius vertinimo standartus. Bet kuris komisijos narys, turintis asmeninį ar profesinį interesų konfliktą su kuriuo nors dalyviu, privalo jį deklaruoti ir prireikus nusišalinti nuo to dalyvio darbo vertinimo.
-
-Vertinimo komisija užtikrina, kad visi vertinimo sprendimai būtų grindžiami paskelbtomis olimpiados taisyklėmis ir nustatytais vertinimo kriterijais. Jos sprendimai dėl sprendimų vertinimo ir apeliacijų turi būti tinkamai dokumentuojami.
+1. Didesnis užduočių, išspręstų 100 % maksimalių taškų, skaičius.
+2. Didesnis procentinis rezultatas sunkiausioje užduotyje (sunkumas objektyviai nustatomas pagal mažiausią vidutinį procentinį visų dalyvių rezultatą; jei vidurkiai sutampa, pirmenybė teikiama didesnio numerio užduočiai), tada antroje pagal sunkumą užduotyje ir taip toliau.
+3. Didesnis bendras taškų skaičius, skirtas būtent paaiškinimams ir pagrindimams, o ne vien galutiniams atsakymams (jei tai numatyta vertinimo sistemoje).
+4. Tik tuo atveju, jei lygybė išlieka, vertinimo komisija surengs papildomą prižiūrimą atrankos užduotį.

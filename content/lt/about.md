@@ -1,25 +1,23 @@
 ## Apie LiLO
 
-Lietuvos lingvistikos olimpiada (LiLO) – tai nacionalinis individualus konkursas Lietuvos bendrojo ugdymo mokyklų mokiniams, besidomintiems kalbomis ir mėgstantiems netradicinius intelektinius iššūkius.
+Lietuvos lingvistikos olimpiada (LiLO) – tai nacionalinės individualiosios varžybos Lietuvos pagrindinių ir vidurinių mokyklų mokiniams, besidomintiems kalbomis ir mėgstantiems netradicinius intelektinius iššūkius.
 
-LiLO tikslas – atgaivinti olimpiadinės lingvistikos tradiciją Lietuvoje, prasidėjusią dar 2006 metais, kai pirmoji Lietuvos komanda dalyvavo [Tarptautinėje lingvistikos olimpiadoje (IOL)](https://ioling.org/) Tartu mieste. Po ilgos pertraukos Lietuvos dalyvavime tarptautinėje arenoje ši iniciatyva suteikia tradicijai naują pradžią ir leidžia mokiniams pažinti kalbos mokslą sprendžiant uždavinius, paremtus įvairiausiomis pasaulio kalbomis. Ilgalaikis mūsų tikslas – sukurti nacionalinės atrankos sistemą ir sudaryti sąlygas Lietuvai dalyvauti Tarptautinėje lingvistikos olimpiadoje (IOL).
+Siekdama atgaivinti Lietuvos dalyvavimą lingvistikos olimpiadose, LiLO kviečia mokinius tyrinėti žmogaus kalbos veikimo dėsningumus, sprendžiant įvairių pasaulio kalbų užduotis. Olimpiada ne tik suteikia įdomią protinę mankštą, bet ir yra nacionalinis atrankos etapas, kurio metu bus formuojama Lietuvos komanda, atstovausianti šaliai 24-ojoje tarptautinėje lingvistikos olimpiadoje (IOL 2027). Ji vyks 2027 m. liepos 21–28 d. Bankoke, Tailande. Daugiau informacijos apie tarptautinę olimpiadą rasi [oficialioje IOL svetainėje (ioling.org)](https://ioling.org/).
 
-Dalyvauti kviečiami visi Lietuvos bendrojo ugdymo mokyklų mokiniai – tiek tie, kurie jau yra sprendę lingvistinius uždavinius, tiek tie, kurie juos išbandys pirmą kartą. Jokių išankstinių lingvistikos ar užsienio kalbų žinių nereikia – užtenka smalsumo ir noro mąstyti nestandartiškai.
+Dalyvauti kviečiami visi Lietuvos mokyklų mokiniai – tiek jau bandę spręsti lingvistines užduotis, tiek bandysiantys jas spręsti pirmą kartą. Tereikia smalsumo ir noro mąstyti nestandartiškai.
 
-Olimpiada vyks 2027 m. sausio 30 d. Vilniuje. Visą informaciją apie formatą, tvarkaraštį ir registraciją rasite mūsų [renginio puslapyje](/lt/when-and-where). Nekantraujame jūsų sulaukti pirmojoje Lietuvos lingvistikos olimpiadoje!
+Olimpiada vyks 2027 m. sausio 30 d. Vilniuje. Išsamią informaciją apie olimpiados formatą, tvarkaraštį ir registraciją rasi [renginio puslapyje](/lt/when-and-where). Laukiame tavęs pirmojoje Lietuvos lingvistikos olimpiadoje!
 
 ## Kas yra lingvistikos olimpiados?
 
-Lingvistikos olimpiados – tai intelektinės varžybos mokiniams, kuriose dalyviai sprendžia netradicinius kalbinius galvosūkius. Savo formatu jos panašios į matematikos ar informatikos olimpiadas, tačiau vietoj skaičių ir algoritmų dalyviai dirba su kalbos duomenimis.
+Lingvistikos olimpiados – tai intelektinės varžybos mokiniams, kuriose sprendžiamos netradicinės kalbinės užduotys. Savo formatu jos panašios į matematikos ir informatikos olimpiadas, tačiau vietoj skaičių ir algoritmų dalyviai dirba su kalbiniais duomenimis.
 
-### Kaip atrodo užduotys?
+Dalyviams pateikiamas nežinomos kalbos žodžių, frazių ar trumpų tekstų rinkinys kartu su jų vertimais. Lygindami pavyzdžius, jie turi nustatyti žodžių darybos, gramatikos, garsų kaitos ar skaičių sistemų dėsningumus ir pritaikyti šias taisykles naujiems atvejams.
 
-Dalyviams pateikiamas rinkinys žodžių, frazių arba trumpų tekstų nepažįstama kalba ir jų vertimai. Lygindami pavyzdžius, jie turi atrasti žodžių darybos, gramatikos, garsų kaitos ar skaitvardžių sistemų dėsningumus ir pritaikyti šias taisykles naujiems atvejams.
+Skirtingai nuo tradicinių kalbų konkursų, lingvistikos olimpiadose nereikia iš anksto mokėti konkrečių kalbų ar turėti lingvistikos žinių. Visa kiekvienai užduočiai spręsti reikalinga informacija pateikiama, o svarbiausia – pastabumas ir loginis mąstymas.
 
-Skirtingai nei tradiciniuose kalbų konkursuose, lingvistikos olimpiadose nereikia mokėti konkrečių kalbų ar turėti lingvistikos pagrindų. Visa uždaviniui išspręsti reikalinga informacija pateikiama pačioje užduotyje – prireiks tik pastabumo ir loginio mąstymo.
+Lingvistikos olimpiadų istorija prasidėjo 1965 m., kai Maskvoje lingvisto Andrejaus Zalizniako iniciatyva buvo surengtos pirmosios varžybos. Šis formatas palaipsniui paplito tarptautiniu mastu, o 2003 m. buvo įkurta Tarptautinė lingvistikos olimpiada (IOL). Šiandien joje dalyvauja mokiniai iš dešimčių šalių, suteikiant talentingiems jauniems kalbų entuziastams galimybę susitikti ir varžytis tarpusavyje.
 
-Lingvistikos olimpiadų istorija prasidėjo 1965 m., kai kalbininko Andrejaus Zalizniako iniciatyva Maskvoje buvo surengta pirmoji olimpiada. Šis formatas pamažu paplito tarptautiniu mastu, o 2003 m. buvo įkurta Tarptautinė lingvistikos olimpiada (IOL). Šiandien ji suburia mokinius iš dešimčių šalių, suteikdama gabiausiems jauniesiems kalbų entuziastams galimybę susitikti ir varžytis tarpusavyje.
+Lietuva prie tarptautinio judėjimo prisijungė 2006 m., kai nacionalinė komanda pirmą kartą dalyvavo IOL Tartu mieste. Nors vėliau Lietuva ilgą laiką nedalyvavo olimpiadoje, susidomėjimas lingvistika išliko dėl atsidavusių entuziastų pastangų ir atvirų praktinių užsiėmimų. Dabar džiaugiamės galėdami atgaivinti šią tradiciją ir sugrąžinti Lietuvą į tarptautinę areną.
 
-Lietuva prie tarptautinio judėjimo prisijungė 2006 m., kai šalies rinktinė pirmą kartą varžėsi IOL Tartu mieste. Nors vėliau šalis ilgam padarė pertrauką, susidomėjimas olimpiadine lingvistika išliko atsidavusių entuziastų ir atvirų treniruočių dėka. Dabar džiaugiamės galėdami atgaivinti šią tradiciją ir sugrąžinti Lietuvą į tarptautinę areną.
-
-Norite išbandyti jėgas? Peržiūrėkite mūsų [pavyzdinių užduočių](/lt/problems) rinkinį su sprendimais bei paaiškinimais ir atraskite lingvistinių galvosūkių pasaulį patys!
+Nori išbandyti? Peržiūrėk mūsų [pavyzdinių užduočių](/lt/problems) rinkinį su sprendimais ir paaiškinimais bei pats atrask lingvistinių galvosūkių pasaulį!

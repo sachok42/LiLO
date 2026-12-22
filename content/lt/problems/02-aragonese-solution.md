@@ -1,11 +1,16 @@
-| Jei vienaskaita baigiasi | Daugiskaitoje pridedama |
+#### Sprendimas
+
+Jei vienaskaitos forma baigiasi:
+
+| Vienaskaitos galūnė | Daugiskaitos galūnė |
 | :--- | :--- |
 | **l** | **-s** |
 | **t** | **-z** |
 | **x** | **-es** |
-| **balsiu** | **-s** |
+| **balsė** | **-s** |
 
-**(a)**
+**Atsakymai:**
+
 1. **concordaus**
 2. **chicolatz**
 3. **chuntas**

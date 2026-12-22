@@ -1,32 +1,38 @@
-- **Žodžių tvarka:** `Prieveiksmis` `Laikas–Veiksmažodis` `Veiksnys` `Būdvardis` `mano`
-- **Tas pats žodis vartojamas kaip būdvardis, prieveiksmis ir veiksmažodis:**
-  - `kwa:` = užaugti (veiksmažodis), aukštas (būdvardis)
-  - `ro:h` = sunokti (veiksmažodis), sunokęs (būdvardis)
-  - `li:Ɂ` = gražus (būdvardis), gražiai (prieveiksmis), tapti gražiam (veiksmažodis)
-  - `ne` = geltonas (būdvardis), pagelsti (veiksmažodis)
-  - `ʤö` = gerai pavykti (veiksmažodis), geras (būdvardis), gerai (prieveiksmis)
-- **Laikas:** `kala-` = būtasis kartinis laikas, `mɨla-` = esamasis atliktinis laikas (*yra + dalyvis*)
+#### Kalbos taisyklės
+
+- **Žodžių tvarka:** prieveiksmis – laiko / veiksmažodžio žymuo – veiksmažodis – subjektas – būdvardis – mano.
+- Ta pati žodžio forma gali būti vartojama kaip būdvardis, prieveiksmis arba veiksmažodis:
+  - `kwa:` = augti (veiksmažodis), aukštas (būdvardis)
+  - `ro:h` = nokti (veiksmažodis), prinokęs (būdvardis)
+  - `li:Ɂ` = gražus (būdvardis), gražiai (prieveiksmis)
+  - `ne` = geltonas (būdvardis, veiksmažodis)
+  - `ʤö` = gerai užderėti (veiksmažodis), geras (būdvardis), gerai (prieveiksmis)
+- **Laikas:**
+  - `kala-` = paprastasis būtasis laikas
+  - `mɨla-` = esamasis atliktinis laikas
+
+#### Atsakymai
 
 **(a)** gražus, gražiai
 
-**(b)** sunokęs (sunokti)
+**(b)** prinokęs
 
 **(c)**
 1. `kalali:Ɂ mo:h ʤö`
 2. `ʤö mɨlane kwɨ: ro:h kya`
 
 **(d)**
-3. Geltonas kukurūzas yra sunokęs.
-4. Kukurūzas gražiai užaugo.
+1. Geltoni kukurūzai prinoko.
+2. Kukurūzai gražiai užaugo.
 
-#### Komentaras
+#### Paaiškinimas
 
-Tai sintaksės uždavinys, sudarytas pagal vadinamąjį *Rozetos akmens* modelį: pateikiami sakiniai su jų vertimais, iš kurių galima perprasti dalį kalbos gramatikos.
+Tai sintaksės užduotis, paremta metodu, vadinamu *Rozetos akmeniu*: pateikiami keli sakiniai su vertimais, iš kurių galima suprasti dalį kalbos gramatikos.
 
-Šiuo atveju žodžių tvarka nėra iš karto akivaizdi. Galime pradėti pažymėdami daiktavardžius: *kukurūzas* (×4, `kwɨ:`) ir *ananasai* (×2, `mo:h`). Po to nesunkiai atpažįstame įvardį *mano* (×3, `kya`).
+Šiuo atveju žodžių tvarka nėra tokia akivaizdi. Galime pradėti nuo daiktavardžių pažymėjimo: *kukurūzai* (4 kartus, `kwɨ:`) ir *ananasai* (2 kartus, `mo:h`). Po to nesunkiai atpažįstame įvardį *mano* (3 kartus, `kya`).
 
-Toliau – veiksmažodžiai: iš dviejų paskutinių sakinių aišku, kad jie turi vidinę sandarą – būtojo kartinio laiko veiksmažodžiai gauna priešdėlį `kala-`, o esamojo atliktinio laiko (*yra ...*) veiksmažodžiai gauna priešdėlį `mɨla-`.
+Toliau – veiksmažodžiai: iš paskutinių dviejų sakinių akivaizdu, kad jie turi vidinę struktūrą – paprastojo būtojo laiko veiksmažodžiai turi priešdėlį `kala-`, o esamojo atliktinio laiko veiksmažodžiai – `mɨla-`.
 
-Būdvardžiai eina po daiktavardžių, pavyzdžiui, `mo:h ne` (*geltoni ananasai*) ir `kwɨ: li:Ɂ` (*gražus kukurūzas*). Norint būdvardį pavartoti kaip veiksmažodį, tiesiog pridedamas veiksmažodžio priešdėlis, pavyzdžiui, `ne` – `kalane` (*geltonas* – *pagelto*) ir `kwa:` – `kalakwa:` – `mɨlakwa:` (*aukštas* – *užaugo* – *yra užaugęs*).
+Būdvardžiai eina po daiktavardžių, kaip pavyzdyje `mo:h ne` (*geltoni ananasai*) ir `kwɨ: li:Ɂ` (*gražūs kukurūzai*). Norint būdvardį vartoti kaip veiksmažodį, tereikia pridėti veiksmažodžio priešdėlį, kaip pavyzdžiuose `ne` – `kalane` (*geltonas* – *pagelto*) ir `kwa:` – `kalakwa:` – `mɨlakwa:` (*aukštas* – *užaugo* – *yra užaugęs*).
 
-Prieveiksmis eina sakinio pradžioje, pavyzdžiui, `li:Ɂ` (*gražiai*) ir `ʤö` (*gerai*). (Atkreipkite dėmesį, kad žodis *gerai* junginyje *gerai pavyko* yra veiksmažodžio dalis.) Prieveiksmiai, būdvardžiai ir veiksmažodžių šaknys turi tą pačią formą.
+Prieveiksmis eina sakinio pradžioje, kaip `li:Ɂ` (*gražiai*) ir `ʤö` (*gerai*). (Atkreipk dėmesį, kad žodyje *gerai užderėti* žodis *gerai* yra veiksmažodžio dalis.) Prieveiksmiai, būdvardžiai ir veiksmažodžių šaknys turi tą pačią formą.

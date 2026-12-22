@@ -1,34 +1,36 @@
-## Informacija apie renginį
+## Renginio informacija ir taisyklės
 
-| Sritis | Informacija |
+| Informacija | Duomenys |
 | :--- | :--- |
 | **Data** | 2027 m. sausio 30 d., šeštadienis |
-| **Laikas** | 10:00 – 13:00 (registracija prasideda 9:30) |
+| **Laikas** | 10:00–13:00 (registracija prasideda 9:30) |
 | **Vieta** | Šolomo Aleichemo gimnazija (J. I. Kraševskio g. 5, Vilnius, LT-08118, Lietuva) |
-| **Dalyviai** | Lietuvos bendrojo ugdymo mokyklų mokiniai (jaunesni nei 20 metų 2027 m. liepos 21 d., nestudijuojantys nuolatinėse aukštojo mokslo studijose) |
-| **Registracija** | Per [„Google“ formą](https://forms.gle/5ejoJZDmaUHHsZkd9) |
+| **Dalyvavimo sąlygos** | Lietuvos mokyklų mokiniai (2027 m. liepos 21 d. jaunesni nei 20 metų ir nestudijuojantys aukštojoje mokykloje nuolatinių studijų forma) |
+| **Registracija** | [„Google Forms“ forma](https://forms.gle/5ejoJZDmaUHHsZkd9) (registracija vyksta iki 2027 m. sausio 23 d.) |
 
-Išsamų olimpiados formatą, taisykles ir vertinimo gaires rasite puslapyje [Olimpiados formatas](/lt/format).
+Visa informacija apie olimpiados formatą, taisykles ir vertinimo gaires pateikiama puslapyje [Olimpiados formatas](/lt/format).
 
 ### Kaip dalyvauti
 
-Norėdami dalyvauti olimpiadoje, turite užpildyti internetinę registracijos [„Google“ formą](https://forms.gle/5ejoJZDmaUHHsZkd9). Dalyvavimas yra visiškai nemokamas – jokių mokesčių dalyviams ar mokykloms nėra.
+Norint dalyvauti olimpiadoje, reikia užpildyti [internetinę registracijos formą „Google Forms“](https://forms.gle/5ejoJZDmaUHHsZkd9). Dalyvavimas yra visiškai nemokamas – dalyviams ir mokykloms nėra jokių papildomų išlaidų ar mokesčių.
 
-Pildydami formą įsitikinkite, kad visi duomenys yra tikslūs ir nurodėte galiojantį el. pašto adresą, nes juo siųsime svarbius pranešimus.
+Pildydamas formą įsitikink, kad visi tavo duomenys yra tikslūs ir nurodei galiojantį el. pašto adresą, nes juo siųsime svarbius pranešimus.
 
-Jei jums reikalingos specialios sąlygos, pavyzdžiui, leidimas naudotis dvikalbiu žodynu, nurodykite tai atitinkamoje formos skiltyje.
+Jei tau reikalingos specialios sąlygos, pavyzdžiui, leidimas naudotis dvikalbiu žodynu, nurodyk tai atitinkamoje formos skiltyje.
 
-Pateikę registraciją, gausite patvirtinimo laišką. Artėjant olimpiados dienai atsiųsime papildomą laišką su tiksliu tvarkaraščiu, vietos detalėmis ir praktiniais nurodymais renginio dienai.
+Pateikęs registraciją gausi patvirtinimo el. laišką. Artėjant olimpiados dienai, atsiųsime papildomą pranešimą su tiksliu tvarkaraščiu, vietos informacija ir praktiniais nurodymais.
 
 ### Registracijos terminas ir pakeitimai
 
-Registracijos terminas bus paskelbtas oficialioje olimpiados svetainėje ir registracijos formoje. Po termino pateiktos registracijos gali būti nepriimamos. Dalyvių, kurie nebegalės atvykti, prašome kuo anksčiau apie tai pranešti organizatoriams.
+Registracija vyksta iki 2027 m. sausio 23 d. (23:59 EET). Po šio termino pateiktos registracijos gali būti nepriimamos.
+
+Jei nebegali dalyvauti arba nori atnaujinti savo duomenis, kuo greičiau susisiek su organizatoriais.
 
 ### Klausimai ir kontaktai
 
-Jei turite klausimų apie olimpiadą, atsiliepimų ar bendradarbiavimo idėjų, susisiekite su mūsų komanda el. paštu [lietuvos.lingvistika@gmail.com](mailto:lietuvos.lingvistika@gmail.com).
+Jei turi klausimų apie olimpiadą, pastabų ar bendradarbiavimo idėjų, susisiek su mūsų komanda el. paštu [lietuvos.lingvistika@gmail.com](mailto:lietuvos.lingvistika@gmail.com).
 
-Naujienas taip pat galite sekti mūsų socialiniuose tinkluose:
+Taip pat gali sekti mūsų socialinių tinklų kanalus, kad gautum naujausią informaciją:
 
 - **Facebook:** [Lithuanian Linguistics Olympiad](https://www.facebook.com/profile.php?id=61596565466497)
 - **Instagram:** *(netrukus)*
