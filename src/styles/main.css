@@ -175,7 +175,7 @@ body {
   transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.lang-toggle.is-lt .lang-toggle-thumb {
+.lang-toggle.is-en .lang-toggle-thumb {
   transform: translateX(30px);
 }
 

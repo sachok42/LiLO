@@ -15,12 +15,20 @@ const toggleLabel = ui[lang].langToggle.switchLabel;
 <a
   href={switchHref}
   hreflang={otherLang}
-  class:list={['lang-toggle', { 'is-lt': lang === 'lt' }]}
+  class:list={['lang-toggle', { 'is-en': lang === 'en' }]}
   aria-label={toggleLabel}
   title={toggleLabel}
   data-lang-toggle
 >
   <span class="lang-toggle-thumb" aria-hidden="true"></span>
+
+  <span class:list={['lang-toggle-flag', { active: lang === 'lt' }]} aria-hidden="true">
+    <svg viewBox="0 0 60 60" width="18" height="18" class="flag-icon" focusable="false">
+      <rect y="0" width="60" height="20" fill="#FDB913" />
+      <rect y="20" width="60" height="20" fill="#006A44" />
+      <rect y="40" width="60" height="20" fill="#C1272D" />
+    </svg>
+  </span>
 
   <span class:list={['lang-toggle-flag', { active: lang === 'en' }]} aria-hidden="true">
     <svg viewBox="0 0 60 60" width="18" height="18" class="flag-icon" focusable="false">
@@ -29,14 +37,6 @@ const toggleLabel = ui[lang].langToggle.switchLabel;
       <path d="M0,0 L60,60 M60,0 L0,60" stroke="#C8102E" stroke-width="5" />
       <path d="M30,0 V60 M0,30 H60" stroke="#ffffff" stroke-width="16" />
       <path d="M30,0 V60 M0,30 H60" stroke="#C8102E" stroke-width="9" />
-    </svg>
-  </span>
-
-  <span class:list={['lang-toggle-flag', { active: lang === 'lt' }]} aria-hidden="true">
-    <svg viewBox="0 0 60 60" width="18" height="18" class="flag-icon" focusable="false">
-      <rect y="0" width="60" height="20" fill="#FDB913" />
-      <rect y="20" width="60" height="20" fill="#006A44" />
-      <rect y="40" width="60" height="20" fill="#C1272D" />
     </svg>
   </span>
 </a>
@@ -61,7 +61,7 @@ const toggleLabel = ui[lang].langToggle.switchLabel;
       }
 
       event.preventDefault();
-      toggle.classList.toggle('is-lt');
+      toggle.classList.toggle('is-en');
       toggle.querySelectorAll('.lang-toggle-flag').forEach((flag) => {
         flag.classList.toggle('active');
       });

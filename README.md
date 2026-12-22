@@ -4,24 +4,24 @@ A minimalist, bilingual (English & Lithuanian) static website built with **Astro
 
 ## Editing Website Text
 
-Every visible block of text on the website lives in its own plain Markdown file inside [`content/en/`](./content/en/) (English) and [`content/lt/`](./content/lt/) (Lithuanian):
+Every visible block of text on the website lives in its own plain Markdown file inside [`content/lt/`](./content/lt/) (Lithuanian, default) and [`content/en/`](./content/en/) (English, under `/en/`):
 
 | File (`{lang}` = `en` or `lt`) | Where it appears |
 | :--- | :--- |
 | `content/{lang}/hero.md` | Home page hero banner (title, subtitle, short intro) |
 | `content/{lang}/about.md` | Home page "What is a Linguistics Olympiad?" section |
 | `content/{lang}/home-overview.md` | Home page quick links section |
-| `content/{lang}/format.md` | **Format** page (`/format` and `/lt/format`) |
-| `content/{lang}/problems-intro.md` | Introduction on the **Sample Problems** page (`/problems` and `/lt/problems`) |
+| `content/{lang}/format.md` | **Format** page (`/format` and `/en/format`) |
+| `content/{lang}/problems-intro.md` | Introduction on the **Sample Problems** page (`/problems` and `/en/problems`) |
 | `content/{lang}/problems/*.md` | Individual sample problems and their matching `*-solution.md` files |
-| `content/{lang}/event.md` | **When & Where** page (`/when-and-where` and `/lt/when-and-where`) |
+| `content/{lang}/event.md` | **When & Where** page (`/when-and-where` and `/en/when-and-where`) |
 | `content/{lang}/footer.md` | Footer across all pages |
 
 ### Adding a New Sample Problem
 
 1. Add a problem file in `content/en/problems/` and `content/lt/problems/`, e.g. `04-ancient-greek.md` (with `title`, `topic`, `difficulty`, `author`, `source`, and `sourceUrl` at the top).
 2. Add its matching solution files: `04-ancient-greek-solution.md` in both language folders.
-3. The `/problems` and `/lt/problems` pages load and order them automatically by filename — no code changes needed.
+3. The `/problems` and `/en/problems` pages load and order them automatically by filename — no code changes needed.
 
 ## Running Locally
 

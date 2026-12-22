@@ -8,7 +8,7 @@
 | **Dalyviai** | Lietuvos bendrojo ugdymo mokyklų mokiniai (jaunesni nei 20 metų 2027 m. liepos 21 d., nestudijuojantys nuolatinėse aukštojo mokslo studijose) |
 | **Registracija** | Per [„Google“ formą](https://forms.gle/5ejoJZDmaUHHsZkd9) |
 
-Išsamų olimpiados formatą, taisykles ir vertinimo gaires rasite puslapyje [Olimpiados formatas](/lt/format).
+Išsamų olimpiados formatą, taisykles ir vertinimo gaires rasite puslapyje [Olimpiados formatas](/format).
 
 ### Kaip dalyvauti
 
