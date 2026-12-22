@@ -31,15 +31,15 @@ Rašydamas paaiškinimą sutelk dėmesį į pačias taisykles, o ne į tai, kaip
 
 Užuot rašęs:
 
-> „Palyginę 3 ir 8 pavyzdžius, kuriuose veiksmažodis baigiasi *-ka*, o vertimas yra būtojo laiko, galime daryti išvadą, kad būtasis laikas sudaromas prie veiksmažodžio kamieno pridedant *-ka*.“
+> Palyginę 3 ir 8 pavyzdžius, kuriuose veiksmažodis baigiasi *-ka*, o vertimas yra būtojo laiko, galime daryti išvadą, kad būtasis laikas sudaromas prie veiksmažodžio kamieno pridedant *-ka*.
 
 Tiesiog parašyk:
 
-> „Veiksmažodžių būtasis laikas sudaromas prie veiksmažodžio kamieno pridedant *-ka*.“
+> Veiksmažodžių būtasis laikas sudaromas prie veiksmažodžio kamieno pridedant *-ka*.
 
 Tikslus paaiškinimų formatas galutiniam rezultatui įtakos neturi, todėl trumpos taisyklės, lentelės ar formulės, pavyzdžiui:
 
-> `Būtasis laikas = veiksmažodžio kamienas + -ka`
+> Būtasis laikas = veiksmažodžio kamienas + *-ka*
 
 padės sutaupyti brangaus laiko olimpiados metu.
 

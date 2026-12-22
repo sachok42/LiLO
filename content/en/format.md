@@ -31,15 +31,15 @@ When writing your explanation, focus on what the rules are rather than how you f
 
 Instead of writing:
 
-> "By comparing examples 3 and 8, where the verb ends in *-ka* and the translation is in the past tense, we can deduce that the past tense is formed by adding *-ka* to the verb stem,"
+> By comparing examples 3 and 8, where the verb ends in *-ka* and the translation is in the past tense, we can deduce that the past tense is formed by adding *-ka* to the verb stem.
 
 simply state:
 
-> "The past tense of verbs is formed by adding *-ka* to the verb stem."
+> The past tense of verbs is formed by adding *-ka* to the verb stem.
 
 The exact format of your notes does not affect your final score, so using short statements, tables, or formulas, like:
 
-> `Past tense = verb stem + -ka`
+> Past tense = verb stem + *-ka*
 
 will simply help you save valuable time during the round.
 
