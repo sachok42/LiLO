@@ -57,29 +57,29 @@ const ltHref = getLocalizedHref('lt', route);
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a href={getLocalizedHref(lang, '')} class="brand">
-          <span class="brand-mark">LiLO</span>
-          <span class="brand-name">{t.brandName}</span>
-        </a>
-        <div class="header-controls">
-          <nav class="site-nav" aria-label={t.navLabel}>
-            {navLinks.map((link) => {
-              const href = getLocalizedHref(lang, link.route);
-              const path = getLocalizedPath(lang, link.route);
-              const isActive = currentPath === path;
-              return (
-                <a
-                  href={href}
-                  class={isActive ? 'active' : undefined}
-                  aria-current={isActive ? 'page' : undefined}
-                >
-                  {link.label}
-                </a>
-              );
-            })}
-          </nav>
+        <div class="header-top">
+          <a href={getLocalizedHref(lang, '')} class="brand">
+            <span class="brand-mark">LiLO</span>
+            <span class="brand-name">{t.brandName}</span>
+          </a>
           <LanguageToggle lang={lang} route={route} />
         </div>
+        <nav class="site-nav" aria-label={t.navLabel}>
+          {navLinks.map((link) => {
+            const href = getLocalizedHref(lang, link.route);
+            const path = getLocalizedPath(lang, link.route);
+            const isActive = currentPath === path;
+            return (
+              <a
+                href={href}
+                class={isActive ? 'active' : undefined}
+                aria-current={isActive ? 'page' : undefined}
+              >
+                {link.label}
+              </a>
+            );
+          })}
+        </nav>
       </div>
     </header>
 
