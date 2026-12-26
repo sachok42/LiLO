@@ -32,6 +32,10 @@ export const ui = {
     langToggle: {
       switchLabel: 'Perjungti į lietuvių kalbą',
     },
+    iolFootnote: {
+      text: 'Pending accreditation or confirmation of guest participation from the IOL Board.',
+      backLabel: 'Back to reference',
+    },
   },
   lt: {
     brandName: 'Lietuvos lingvistikos olimpiada',
@@ -61,6 +65,10 @@ export const ui = {
     },
     langToggle: {
       switchLabel: 'Switch to English',
+    },
+    iolFootnote: {
+      text: 'Laukiama IOL valdybos akreditacijos arba svečio teisių patvirtinimo.',
+      backLabel: 'Grįžti į tekstą',
     },
   },
 } as const;

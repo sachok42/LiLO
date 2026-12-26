@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import IolFootnote from './IolFootnote.astro';
 import * as heroEn from '../../content/en/hero.md';
 import * as heroLt from '../../content/lt/hero.md';
 import * as aboutEn from '../../content/en/about.md';
@@ -57,6 +58,7 @@ const { title, subtitle } = heroMd.frontmatter as {
   <section class="section">
     <div class="container prose">
       <OverviewContent />
+      <IolFootnote lang={lang} />
     </div>
   </section>
 </Layout>

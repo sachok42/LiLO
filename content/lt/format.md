@@ -57,7 +57,7 @@ Rašytines apeliacijas dėl vertinimo galima pateikti el. paštu [lietuvos.lingv
 
 Nugalėtojai ir prizininkai (I, II ir III laipsnio diplomų laureatai) nustatomi pagal bendrą taškų skaičių. Vienodą taškų skaičių surinkę dalyviai užima tą pačią vietą bendrame reitinge, išskyrus atvejus, kai sprendžiama dėl nacionalinės komandos atrankos.
 
-Pagal galutinę LiLO rezultatų lentelę keturi geriausiai pasirodę reikalavimus atitinkantys mokiniai bus pakviesti atstovauti Lietuvai tarptautinėje lingvistikos olimpiadoje (IOL 2027), kuri vyks 2027 m. liepos 21–28 d. Bankoke, Tailande.
+Pagal galutinę LiLO rezultatų lentelę keturi geriausiai pasirodę reikalavimus atitinkantys mokiniai bus pakviesti atstovauti Lietuvai tarptautinėje lingvistikos olimpiadoje (IOL 2027)<sup id="iol-note-ref" class="footnote-anchor"><a href="#iol-note" class="footnote-ref" aria-label="Išnaša">*</a></sup>, kuri vyks 2027 m. liepos 21–28 d. Bankoke, Tailande.
 
 Kiti aukščiausias vietas užėmę reikalavimus atitinkantys dalyviai gali būti paskirti atsarginiais kandidatais ir pakeisti atrinktus komandos narius, jei šie atsisakytų dalyvauti arba nebeatitiktų dalyvavimo reikalavimų.
 

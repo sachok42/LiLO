@@ -539,6 +539,52 @@ main {
   border-radius: 0 0 4px 4px;
 }
 
+/* Footnotes */
+.footnote-anchor {
+  line-height: 0;
+  scroll-margin-top: 6.5rem;
+}
+
+.footnote-ref {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0 0.08em;
+}
+
+.footnote-ref:hover {
+  text-decoration: underline;
+}
+
+.page-footnote {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--muted);
+  scroll-margin-top: 6.5rem;
+}
+
+.page-footnote p {
+  margin: 0;
+}
+
+.page-footnote-mark {
+  color: var(--green);
+  font-weight: 600;
+  margin-right: 0.25rem;
+}
+
+.footnote-backref {
+  margin-left: 0.35rem;
+  text-decoration: none;
+  font-size: 0.85em;
+}
+
+.footnote-backref:hover {
+  text-decoration: underline;
+}
+
 /* Footer */
 .site-footer {
   margin-top: auto;

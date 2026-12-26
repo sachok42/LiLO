@@ -2,7 +2,7 @@
 
 Lietuvos lingvistikos olimpiada (LiLO) – tai nacionalinės individualiosios varžybos Lietuvos pagrindinių ir vidurinių mokyklų mokiniams, besidomintiems kalbomis ir mėgstantiems netradicinius intelektinius iššūkius.
 
-Siekdama atgaivinti Lietuvos dalyvavimą lingvistikos olimpiadose, LiLO kviečia mokinius tyrinėti žmogaus kalbos veikimo dėsningumus, sprendžiant įvairių pasaulio kalbų užduotis. Olimpiada ne tik suteikia įdomią protinę mankštą, bet ir yra nacionalinis atrankos etapas, kurio metu bus formuojama Lietuvos komanda, atstovausianti šaliai 24-ojoje tarptautinėje lingvistikos olimpiadoje (IOL 2027). Ji vyks 2027 m. liepos 21–28 d. Bankoke, Tailande. Daugiau informacijos apie tarptautinę olimpiadą rasi [oficialioje IOL svetainėje (ioling.org)](https://ioling.org/).
+Siekdama atgaivinti Lietuvos dalyvavimą lingvistikos olimpiadose, LiLO kviečia mokinius tyrinėti žmogaus kalbos veikimo dėsningumus, sprendžiant įvairių pasaulio kalbų užduotis. Olimpiada ne tik suteikia įdomią protinę mankštą, bet ir yra nacionalinis atrankos etapas, kurio metu bus formuojama Lietuvos komanda, atstovausianti šaliai 24-ojoje tarptautinėje lingvistikos olimpiadoje (IOL 2027)<sup id="iol-note-ref" class="footnote-anchor"><a href="#iol-note" class="footnote-ref" aria-label="Išnaša">*</a></sup>. Ji vyks 2027 m. liepos 21–28 d. Bankoke, Tailande. Daugiau informacijos apie tarptautinę olimpiadą rasi [oficialioje IOL svetainėje (ioling.org)](https://ioling.org/).
 
 Dalyvauti kviečiami visi Lietuvos mokyklų mokiniai – tiek jau bandę spręsti lingvistines užduotis, tiek bandysiantys jas spręsti pirmą kartą. Tereikia smalsumo ir noro mąstyti nestandartiškai.
 

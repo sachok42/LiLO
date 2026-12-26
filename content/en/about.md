@@ -2,7 +2,7 @@
 
 The Lithuanian Linguistics Olympiad (LiLO) is a national individual competition for secondary school students in Lithuania who are curious about languages and enjoy unconventional intellectual challenges.
 
-Designed to revive Lithuania's presence in Olympiad linguistics, LiLO invites students to explore the hidden mechanics of human language through puzzles from around the world. Beyond being an exciting mental workout, the competition also serves as the national selection round to form Lithuania's team for the 24th International Linguistics Olympiad (IOL 2027), which will take place in Bangkok, Thailand, from July 21 to 28, 2027. More information about the international competition can be found on the [official IOL website (ioling.org)](https://ioling.org/).
+Designed to revive Lithuania's presence in Olympiad linguistics, LiLO invites students to explore the hidden mechanics of human language through puzzles from around the world. Beyond being an exciting mental workout, the competition also serves as the national selection round to form Lithuania's team for the 24th International Linguistics Olympiad (IOL 2027)<sup id="iol-note-ref" class="footnote-anchor"><a href="#iol-note" class="footnote-ref" aria-label="Footnote">*</a></sup>, which will take place in Bangkok, Thailand, from July 21 to 28, 2027. More information about the international competition can be found on the [official IOL website (ioling.org)](https://ioling.org/).
 
 All secondary school students in Lithuania are welcome to participate, whether you have solved linguistic puzzles before or are trying them for the first time. All it takes is curiosity and a willingness to think outside the box.
 

@@ -1,0 +1,17 @@
+---
+import { ui, type Lang } from '../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const footnote = ui[lang].iolFootnote;
+---
+
+<aside class="page-footnote" id="iol-note">
+  <p>
+    <span class="page-footnote-mark" aria-hidden="true">*</span>{footnote.text}
+    <a href="#iol-note-ref" class="footnote-backref" aria-label={footnote.backLabel}>&#8617;&#xFE0E;</a>
+  </p>
+</aside>

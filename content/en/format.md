@@ -55,7 +55,7 @@ Written appeals regarding grading may be submitted via email to [lietuvos.lingvi
 
 Winners and prize-winners (1st, 2nd, and 3rd degree diplomas) are determined by total scores. Participants with equal scores share the same overall rank, except when breaking ties for the national team.
 
-Based on the final ranking of LiLO, the top 4 eligible students will be invited to represent Lithuania at the International Linguistics Olympiad (IOL 2027), taking place on July 21–28, 2027, in Bangkok, Thailand. The next highest-ranked eligible participants may be designated as reserve candidates to replace any selected student who withdraws or becomes ineligible.
+Based on the final ranking of LiLO, the top 4 eligible students will be invited to represent Lithuania at the International Linguistics Olympiad (IOL 2027)<sup id="iol-note-ref" class="footnote-anchor"><a href="#iol-note" class="footnote-ref" aria-label="Footnote">*</a></sup>, taking place on July 21–28, 2027, in Bangkok, Thailand. The next highest-ranked eligible participants may be designated as reserve candidates to replace any selected student who withdraws or becomes ineligible.
 
 We aim to cover all trip and participation costs through grants and sponsors so the team members do not have to pay. However, because funding can't always be guaranteed upfront, we will update the selected finalists on the final budget and let them know if any contribution is needed.
 

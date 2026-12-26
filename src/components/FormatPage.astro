@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import IolFootnote from './IolFootnote.astro';
 import * as formatEn from '../../content/en/format.md';
 import * as formatLt from '../../content/lt/format.md';
 import { ui, type Lang } from '../i18n/ui';
@@ -16,6 +17,7 @@ const FormatContent = lang === 'lt' ? formatLt.Content : formatEn.Content;
   <section class="section">
     <div class="container prose">
       <FormatContent />
+      <IolFootnote lang={lang} />
     </div>
   </section>
 </Layout>
